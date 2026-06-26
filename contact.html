@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Cambodia Tourism Portal</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html">Cambodia Tourism Portal</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="main-nav" id="mainNav">
+          <a href="index.html">Home</a>
+          <a href="destinations.html">Destinations</a>
+          <a href="events.html">Events</a>
+          <a href="guide.html">Travel Guide</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="about.html">About</a>
+          <a href="contact.html" class="active">Contact</a>
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">Dark</button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero hero-secondary">
+        <div class="container hero-copy">
+          <span class="eyebrow">Contact Us</span>
+          <h1>Send us a message about your Cambodia plans</h1>
+          <p>Use the contact form to ask questions about destinations, festivals, transportation, and more.</p>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container contact-grid">
+          <div class="card contact-card">
+            <h2>Contact form</h2>
+            <form id="contactForm" class="contact-form" novalidate>
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Subject" required />
+
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Your message" required></textarea>
+
+              <button class="button" type="submit">Submit</button>
+              <p class="form-status" id="formStatus"></p>
+            </form>
+          </div>
+          <aside class="card contact-sidebar">
+            <h3>Contact details</h3>
+            <p>We are happy to help you plan your Cambodia trip with helpful advice and travel ideas.</p>
+            <ul>
+              <li><strong>Email:</strong> orkmono50@gmail.com</li>
+              <li><strong>Phone:</strong> +855 71 760 6282</li>
+              <li><strong>Location:</strong> Phnom Penh, Cambodia</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>Get in touch</h3>
+          <p>Reach out for itinerary support, festival questions, or practical travel advice.</p>
+        </div>
+        <div>
+          <h3>Useful links</h3>
+          <ul>
+            <li><a href="guide.html">Travel Guide</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Follow</h3>
+          <div class="social-list">
+            <a href="#">FB</a>
+            <a href="#">IG</a>
+            <a href="#">YT</a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© 2026 Cambodia Tourism Portal. Contact support ready.</p>
+      </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+    <script src="js/script.js"></script>
+  </body>
+</html>

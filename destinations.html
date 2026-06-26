@@ -1,0 +1,173 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Destinations | Cambodia Tourism Portal</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html">Cambodia Tourism Portal</a>
+        <nav class="main-nav" id="mainNav">
+          <a href="index.html">Home</a>
+          <a href="destinations.html" class="active">Destinations</a>
+          <a href="events.html">Events</a>
+          <a href="guide.html">Travel Guide</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-tools">
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">Dark</button>
+          <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero hero-secondary">
+        <div class="container hero-copy">
+          <span class="eyebrow">Destinations</span>
+          <h1>Discover Cambodia’s temples, cities, islands, and parks</h1>
+          <p>Filter destinations by type to find memorable experiences for every kind of traveler.</p>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container filter-panel">
+          <input id="destinationSearch" class="search-input" type="search" placeholder="Search destinations..." aria-label="Search destinations" />
+          <div class="filter-buttons" id="categoryFilter">
+            <button class="filter-button active" data-category="all">All</button>
+            <button class="filter-button" data-category="temple">Temple</button>
+            <button class="filter-button" data-category="city">City</button>
+            <button class="filter-button" data-category="island">Island</button>
+            <button class="filter-button" data-category="park">Park</button>
+          </div>
+        </div>
+
+        <div class="container grid-3" id="destinationGrid">
+          <article class="card destination-card" data-title="Angkor Wat" data-category="temple">
+            <img src="images/angkor-wat.jpg" alt="Angkor Wat" />
+            <h3>Angkor Wat</h3>
+            <p>The largest religious monument in the world, famous for sunrise views and ancient Khmer architecture.</p>
+            <span class="tag">Temple</span>
+          </article>
+
+          <article class="card destination-card" data-title="Bayon Temple" data-category="temple">
+            <img src="images/bayon.jpg" alt="Bayon Temple" />
+            <h3>Bayon Temple</h3>
+            <p>Situated in the heart of Angkor Thom, Bayon is known for its smiling stone faces and detailed carvings.</p>
+            <span class="tag">Temple</span>
+          </article>
+
+          <article class="card destination-card" data-title="Ta Prohm" data-category="temple">
+            <img src="images/ta-prohm.jpg" alt="Ta Prohm" />
+            <h3>Ta Prohm</h3>
+            <p>Explore the atmospheric jungle temple made famous by its giant tree roots and cinematic ruins.</p>
+            <span class="tag">Temple</span>
+          </article>
+
+          <article class="card destination-card" data-title="Phnom Bakheng" data-category="temple">
+            <img src="images/phnom-bakheng.jpg" alt="Phnom Bakheng" />
+            <h3>Phnom Bakheng</h3>
+            <p>Climb this hilltop temple for panoramic views above the Angkor plains at sunrise or sunset.</p>
+            <span class="tag">Temple</span>
+          </article>
+
+          <article class="card destination-card" data-title="Royal Palace" data-category="city">
+            <img src="images/royal-palace.jpg" alt="Royal Palace Phnom Penh" />
+            <h3>Royal Palace</h3>
+            <p>Visit the glittering royal compound and Silver Pagoda located on the Tonle Sap riverfront.</p>
+            <span class="tag">City</span>
+          </article>
+
+          <article class="card destination-card" data-title="Phnom Penh Riverside" data-category="city">
+            <img src="images/phnom-penh.jpg" alt="Phnom Penh Riverside" />
+            <h3>Phnom Penh Riverside</h3>
+            <p>Enjoy lively riverside cafes, sunsets along the Mekong, and a walk through the city’s cultural center.</p>
+            <span class="tag">City</span>
+          </article>
+
+          <article class="card destination-card" data-title="Siem Reap Night Market" data-category="city">
+            <img src="images/siem-reap.jpg" alt="Siem Reap Night Market" />
+            <h3>Siem Reap Night Market</h3>
+            <p>Shop local crafts, taste street food, and soak in the bustling evening atmosphere near Pub Street.</p>
+            <span class="tag">City</span>
+          </article>
+
+          <article class="card destination-card" data-title="Koh Rong" data-category="island">
+            <img src="images/koh-rong.jpg" alt="Koh Rong" />
+            <h3>Koh Rong</h3>
+            <p>Relax on powder-white sand and swim in warm, turquoise waters on Cambodia’s most popular island.</p>
+            <span class="tag">Island</span>
+          </article>
+
+          <article class="card destination-card" data-title="Koh Rong Sanloem" data-category="island">
+            <img src="images/gallery-3.jpg" alt="Koh Rong Sanloem" />
+            <h3>Koh Rong Sanloem</h3>
+            <p>Choose a quieter island escape with hidden coves, jungle trails, and calm snorkeling spots.</p>
+            <span class="tag">Island</span>
+          </article>
+
+          <article class="card destination-card" data-title="Sihanoukville Beach" data-category="island">
+            <img src="images/sihanoukville.jpg" alt="Sihanoukville Beach" />
+            <h3>Sihanoukville Beach</h3>
+            <p>Explore the busy coastal town and its nearby beaches with plenty of accommodation and seafood restaurants.</p>
+            <span class="tag">Island</span>
+          </article>
+
+          <article class="card destination-card" data-title="Bokor National Park" data-category="park">
+            <img src="images/bokor.jpg" alt="Bokor National Park" />
+            <h3>Bokor National Park</h3>
+            <p>Hike misty mountains, discover waterfalls, and visit abandoned colonial buildings above the coast.</p>
+            <span class="tag">Park</span>
+          </article>
+
+          <article class="card destination-card" data-title="Ream National Park" data-category="park">
+            <img src="images/ream.jpg" alt="Ream National Park" />
+            <h3>Ream National Park</h3>
+            <p>Experience coastal mangroves, forest trails, and wildlife near Sihanoukville’s scenic nature reserve.</p>
+            <span class="tag">Park</span>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>Visit Cambodia</h3>
+          <p>Choose the best destinations for temples, beaches, cities, and natural parks.</p>
+        </div>
+        <div>
+          <h3>Quick links</h3>
+          <ul>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="guide.html">Travel Guide</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Connect</h3>
+          <div class="social-list">
+            <a href="#">FB</a>
+            <a href="#">IG</a>
+            <a href="#">YT</a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© 2026 Cambodia Tourism Portal. Explore Cambodia with confidence.</p>
+      </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+    <script src="js/script.js"></script>
+  </body>
+</html>

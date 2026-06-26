@@ -1,0 +1,11 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Node dependencies if added later
+node_modules/
+
+# VS Code workspace settings
+.vscode/
+
+/net-commander

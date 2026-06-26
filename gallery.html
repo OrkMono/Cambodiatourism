@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery | Cambodia Tourism Portal</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html">Cambodia Tourism Portal</a>
+        <nav class="main-nav" id="mainNav">
+          <a href="index.html">Home</a>
+          <a href="destinations.html">Destinations</a>
+          <a href="events.html">Events</a>
+          <a href="guide.html">Travel Guide</a>
+          <a href="gallery.html" class="active">Gallery</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-tools">
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">Dark</button>
+          <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero hero-secondary">
+        <div class="container hero-copy">
+          <span class="eyebrow">Gallery</span>
+          <h1>Browse Cambodia through inspiring photography</h1>
+          <p>Click any image to view a larger preview of Cambodia’s temples, coastlines, culture, and landscapes.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container gallery-grid" id="galleryGrid">
+          <button class="gallery-item" data-src="images/gallery-1.jpg" aria-label="Open Angkor Wat image">
+            <img src="images/gallery-1.jpg" alt="Angkor Wat sunrise" />
+            <span class="gallery-caption">Angkor Wat Sunrise</span>
+          </button>
+
+          <button class="gallery-item" data-src="images/gallery-2.jpg" aria-label="Open Phnom Penh image">
+            <img src="images/gallery-2.jpg" alt="Phnom Penh skyline" />
+            <span class="gallery-caption">Phnom Penh Riverside</span>
+          </button>
+
+          <button class="gallery-item" data-src="images/gallery-3.jpg" aria-label="Open Koh Rong image">
+            <img src="images/gallery-3.jpg" alt="Koh Rong beach" />
+            <span class="gallery-caption">Koh Rong Beach</span>
+          </button>
+
+          <button class="gallery-item" data-src="images/gallery-4.jpg" aria-label="Open Khmer culture image">
+            <img src="images/gallery-4.jpg" alt="Khmer cultural performance" />
+            <span class="gallery-caption">Khmer Culture</span>
+          </button>
+
+          <button class="gallery-item" data-src="images/gallery-5.jpg" aria-label="Open Bokor National Park image">
+            <img src="images/gallery-5.jpg" alt="Bokor National Park" />
+            <span class="gallery-caption">Bokor National Park</span>
+          </button>
+
+          <button class="gallery-item" data-src="images/gallery-6.jpg" aria-label="Open Tonle Sap image">
+            <img src="images/gallery-6.jpg" alt="Tonle Sap boats" />
+            <span class="gallery-caption">Tonle Sap Lake</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">×</button>
+      <img id="lightboxImage" src="" alt="Preview image" />
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>Photo Stories</h3>
+          <p>Enjoy Cambodia’s nature, heritage, and coastal beauty through curated visual highlights.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="guide.html">Travel Guide</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Follow</h3>
+          <div class="social-list">
+            <a href="#">FB</a>
+            <a href="#">IG</a>
+            <a href="#">YT</a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© 2026 Cambodia Tourism Portal. Lightbox preview ready for deployment.</p>
+      </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+    <script src="js/script.js"></script>
+  </body>
+</html>
